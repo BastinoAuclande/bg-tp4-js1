@@ -1,43 +1,47 @@
 "use strict";
-// --- f1 : Tableau simple d'étudiants ---
-// Ici on utilise un tableau (Array) 
-function f1() {
-    // Déclaration d'un tableau de chaînes de caractères
-    const etudiants = ["Etudiant1", "Etudiant2", "Etudiant3"];
 
-    // Ici on utilise une boucle for...of pour parcourir le tableau
-    for (const etudiant of etudiants) {
-        // Ici on utilise console.log() pour afficher 
-        console.log(etudiant);
-    }
+// ============================================================
+// TP4 - Exercice 2 : Tableaux et Objets
+// ============================================================
+
+// --- f1 : Tableau de chaînes ---
+// Déclaration d'un tableau (vu dans le slide sur les tableaux)
+let etudiants = ["Etudiant1", "Etudiant2", "Etudiant3"];
+
+function f1() {
+  // Parcours d'un tableau avec une boucle for (vu dans le slide sur les boucles)
+  for (let i = 0; i < etudiants.length; i++) {
+    // Accès à un élément par son index (vu dans le slide sur les tableaux)
+    console.log(etudiants[i]);
+  }
 }
 
 // --- f2 : Objet étudiant ---
-// Ici on utilise un objet littéral
-function f2() {
-    const etudiant = {
-        nom: "John",
-        prenom: "DOE",
-        age: 30
-    };
+// Déclaration d'un objet littéral (vu dans le slide sur les objets)
+let etudiant = {
+  nom: "John",
+  prenom: "DOE",
+  age: 30
+};
 
-    // Ici on affiche l'objet complet avec console.log()
-    // Le navigateur affiche l'objet sous forme {nom: 'John', prenom: 'DOE', age: 30}
-    console.log(etudiant);
+function f2() {
+  // Accès aux propriétés d'un objet (vu dans le slide sur les objets)
+  // Affichage de l'objet complet (vu dans le slide sur console.log)
+  console.log(etudiant);
 }
 
 // --- f3 : Tableau d'objets étudiants ---
-// Ici on combine tableau et objets
-function f3() {
-    const etudiants = [
-        { nom: "nom1", prenom: "prenom1", age: 21 },
-        { nom: "nom2", prenom: "prenom2", age: 22 },
-        { nom: "nom3", prenom: "prenom3", age: 23 }
-    ];
+// Tableau d'objets (vu dans le slide sur les tableaux et objets)
+let etudiantsObjets = [
+  { nom: "nom1", prenom: "prenom1", age: 21 },
+  { nom: "nom2", prenom: "prenom2", age: 22 },
+  { nom: "nom3", prenom: "prenom3", age: 23 }
+];
 
-    // Ici on utilise une boucle for...of
-    for (const etudiant of etudiants) {
-        // Ici on utilise la concaténation pour formater l'affichage
-        console.log(etudiant.nom + "-" + etudiant.prenom + "-" + etudiant.age);
-    }
+function f3() {
+  // Parcours d'un tableau d'objets avec for...of (vu dans le slide sur les boucles)
+  for (let e of etudiantsObjets) {
+    // Concaténation des propriétés (vu dans le slide sur les opérateurs)
+    console.log(e.nom + "-" + e.prenom + "-" + e.age);
+  }
 }

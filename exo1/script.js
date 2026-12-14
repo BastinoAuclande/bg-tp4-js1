@@ -1,40 +1,46 @@
 "use strict";
 
-// f1 : affiche le nom "John"
-// On utilise une fonction sans paramètre
+// ============================================================
+// TP4 - Exercice 1 : Bases du langage JavaScript
+// ============================================================
+
+// Déclaration de variables avec let (vu dans le slide sur les variables)
+// Types primitifs : string, number (vu dans le slide sur les types de données)
+let nom = "John";          // string
+let prenom = "Doe";        // string
+let age = 30;              // number (entier)
+let note = 15;             // number (entier)
+let pi = 3.14;             // number (flottant)
+
+// Fonction f1 : affiche le nom
+// Déclaration de fonction (vu dans le slide sur les fonctions)
 function f1() {
-    // Ici on utilise console.log() pour afficher
-    console.log("John");
+  // console.log() pour l'affichage (vu dans le slide sur la sortie console)
+  console.log(nom);
 }
 
-// f2 : affiche le prénom "Doe"
+// Fonction f2 : affiche le prénom
 function f2() {
-    console.log("Doe");
+  console.log(prenom);
 }
 
-// f3 : affiche "John-Doe" (concaténation de chaînes)
-// Ici on utilise la concaténation avec l'opérateur +
+// Fonction f3 : concatène nom et prénom avec un tiret
+// Concaténation de chaînes (vu dans le slide sur les opérateurs)
 function f3() {
-    const nom = "John";
-    const prenom = "Doe";
-    console.log(nom + "-" + prenom);
+  console.log(nom + "-" + prenom);
 }
 
-// f4 : affiche l'âge 30 (type number)
-// Ici on utilise une variable de type number
+// Fonction f4 : affiche l'âge
 function f4() {
-    const age = 30;
-    console.log(age);
+  console.log(age);
 }
 
-// f5 : affiche la note 15 (type number)
+// Fonction f5 : affiche la note
 function f5() {
-    const note = 15;
-    console.log(note);
+  console.log(note);
 }
 
-// f6 : affiche la valeur de Pi 3.14 (type float/number)
+// Fonction f6 : affiche Pi
 function f6() {
-    const pi = 3.14;
-    console.log(pi);
+  console.log(pi);
 }
