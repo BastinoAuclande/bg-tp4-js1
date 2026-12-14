@@ -1,9 +1,9 @@
 "use strict";
 
 // f1 : affiche le nom "John"
-// On utilise une fonction sans paramètre (vu dans le slide 20)
+// On utilise une fonction sans paramètre
 function f1() {
-    // Ici on utilise console.log() pour afficher (vu dans le slide 15)
+    // Ici on utilise console.log() pour afficher
     console.log("John");
 }
 
@@ -13,7 +13,7 @@ function f2() {
 }
 
 // f3 : affiche "John-Doe" (concaténation de chaînes)
-// Ici on utilise la concaténation avec l'opérateur + (vu dans le slide 18)
+// Ici on utilise la concaténation avec l'opérateur +
 function f3() {
     const nom = "John";
     const prenom = "Doe";
@@ -21,7 +21,7 @@ function f3() {
 }
 
 // f4 : affiche l'âge 30 (type number)
-// Ici on utilise une variable de type number (vu dans le slide 12)
+// Ici on utilise une variable de type number
 function f4() {
     const age = 30;
     console.log(age);
